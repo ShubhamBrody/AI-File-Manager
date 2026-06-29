@@ -1,0 +1,387 @@
+/* ═══════════════════════════════════════════════════════════
+   AI File Manager — Catppuccin Mocha Dark Theme (Rich)
+   ═══════════════════════════════════════════════════════════ */
+
+* {
+    font-family: "Segoe UI", "Inter", "Roboto", sans-serif;
+}
+
+QMainWindow {
+    background-color: #1e1e2e;
+}
+
+/* ─────────────────────────── SIDEBAR ─────────────────────────── */
+
+QFrame#sidebar {
+    background-color: #11111b;
+    border-right: 1px solid #1e1e2e;
+}
+
+QWidget#sidebarHeader {
+    background-color: #181825;
+}
+
+QLabel#sidebarTitle {
+    color: #cdd6f4;
+    font-size: 16px;
+    font-weight: bold;
+    background: transparent;
+    padding: 0;
+}
+
+QLabel#sidebarSubtitle {
+    color: #585b70;
+    font-size: 10px;
+    background: transparent;
+    padding: 0;
+}
+
+QLabel#sectionHeader {
+    color: #585b70;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 0 0 4px 0;
+    background: transparent;
+}
+
+QFrame#sidebarSeparator {
+    background-color: #1e1e2e;
+    border: none;
+}
+
+QWidget#sidebarFooter {
+    background-color: #11111b;
+}
+
+/* Status rows */
+QWidget#statusRow {
+    background: transparent;
+}
+
+/* Quick action buttons — Explore */
+QPushButton#quickAction {
+    background-color: transparent;
+    color: #bac2de;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 12px;
+    text-align: left;
+}
+
+QPushButton#quickAction:hover {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-color: #89b4fa;
+}
+
+QPushButton#quickAction:pressed {
+    background-color: #313244;
+}
+
+/* Quick action buttons — Perform */
+QPushButton#quickActionPerform {
+    background-color: transparent;
+    color: #bac2de;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 12px;
+    text-align: left;
+}
+
+QPushButton#quickActionPerform:hover {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-color: #f9e2af;
+}
+
+QPushButton#quickActionPerform:pressed {
+    background-color: #313244;
+}
+
+/* Storage progress bar */
+QProgressBar#storageBar {
+    background-color: #313244;
+    border: none;
+    border-radius: 3px;
+}
+
+QProgressBar#storageBar::chunk {
+    background-color: #89b4fa;
+    border-radius: 3px;
+}
+
+/* ─────────────────────── CHAT HEADER ─────────────────────── */
+
+QFrame#chatHeader {
+    background-color: #181825;
+    border: none;
+}
+
+QFrame#chatSep {
+    background-color: #313244;
+    border: none;
+}
+
+QLabel#chatHeaderTitle {
+    color: #cdd6f4;
+    font-size: 15px;
+    font-weight: bold;
+    background: transparent;
+}
+
+QLabel#chatHeaderHint {
+    color: #585b70;
+    font-size: 11px;
+    background: transparent;
+}
+
+QPushButton#clearButton {
+    background-color: transparent;
+    color: #6c7086;
+    border: 1px solid #313244;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 11px;
+}
+
+QPushButton#clearButton:hover {
+    background-color: #313244;
+    color: #f38ba8;
+    border-color: #f38ba8;
+}
+
+/* ─────────────────────── CHAT AREA ─────────────────────── */
+
+QScrollArea#chatScroll {
+    background-color: #1e1e2e;
+    border: none;
+}
+
+QWidget#chatContainer {
+    background-color: #1e1e2e;
+}
+
+/* ── User bubble ── */
+QFrame#userBubble {
+    background-color: #313244;
+    border: 1px solid #45475a;
+    border-radius: 16px;
+    border-top-right-radius: 4px;
+    padding: 12px 16px;
+}
+
+QFrame#userBubble QLabel {
+    color: #cdd6f4;
+    font-size: 13px;
+    background: transparent;
+}
+
+/* ── Assistant bubble ── */
+QFrame#assistantBubble {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 16px;
+    border-top-left-radius: 4px;
+    padding: 12px 16px;
+}
+
+QFrame#assistantBubble QLabel {
+    color: #cdd6f4;
+    font-size: 13px;
+    background: transparent;
+    line-height: 1.5;
+}
+
+/* ── System bubble ── */
+QFrame#systemBubble {
+    background-color: transparent;
+    border: none;
+    padding: 4px 12px;
+}
+
+QFrame#systemBubble QLabel {
+    color: #585b70;
+    font-size: 11px;
+    font-style: italic;
+    background: transparent;
+}
+
+/* ── Thinking panel ── */
+QFrame#thinkingPanel {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 14px;
+    margin: 6px 80px 6px 8px;
+    padding: 4px;
+}
+
+/* ─────────────────────── INPUT AREA ─────────────────────── */
+
+QFrame#inputWrapper {
+    background-color: #181825;
+    border-top: 1px solid #313244;
+}
+
+/* Suggestion chips */
+QPushButton#suggestionChip {
+    background-color: #1e1e2e;
+    color: #a6adc8;
+    border: 1px solid #313244;
+    border-radius: 14px;
+    padding: 5px 14px;
+    font-size: 11px;
+}
+
+QPushButton#suggestionChip:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+    border-color: #89b4fa;
+}
+
+/* Chat input */
+QTextEdit#chatInput {
+    background-color: #11111b;
+    color: #cdd6f4;
+    border: 1px solid #313244;
+    border-radius: 14px;
+    padding: 12px 16px;
+    font-size: 13px;
+    selection-background-color: #585b70;
+}
+
+QTextEdit#chatInput:focus {
+    border: 1px solid #89b4fa;
+}
+
+/* Send button */
+QPushButton#sendButton {
+    background-color: #89b4fa;
+    color: #11111b;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    min-width: 42px;
+    max-width: 42px;
+    min-height: 42px;
+    max-height: 42px;
+}
+
+QPushButton#sendButton:hover {
+    background-color: #b4befe;
+}
+
+QPushButton#sendButton:pressed {
+    background-color: #74c7ec;
+}
+
+QPushButton#sendButton:disabled {
+    background-color: #313244;
+    color: #45475a;
+}
+
+/* ─────────────────── CONFIRMATION DIALOG ─────────────────── */
+
+QDialog#confirmDialog {
+    background-color: #1e1e2e;
+}
+
+QLabel#confirmTitle {
+    color: #f38ba8;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QLabel#confirmText {
+    color: #cdd6f4;
+    font-size: 13px;
+}
+
+QListWidget#actionList {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 8px;
+    color: #cdd6f4;
+    font-size: 12px;
+    padding: 6px;
+}
+
+QListWidget#actionList::item {
+    padding: 8px 10px;
+    border-bottom: 1px solid #1e1e2e;
+    border-radius: 4px;
+}
+
+QListWidget#actionList::item:selected {
+    background-color: #313244;
+}
+
+QPushButton#confirmYes {
+    background-color: #a6e3a1;
+    color: #11111b;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 28px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QPushButton#confirmYes:hover {
+    background-color: #94e2d5;
+}
+
+QPushButton#confirmNo {
+    background-color: #45475a;
+    color: #cdd6f4;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 28px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QPushButton#confirmNo:hover {
+    background-color: #585b70;
+}
+
+/* ─────────────────────── SCROLLBAR ─────────────────────── */
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 6px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #313244;
+    border-radius: 3px;
+    min-height: 40px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #45475a;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* ─────────────────────── TOOLTIPS ─────────────────────── */
+
+QToolTip {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+}

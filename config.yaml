@@ -1,0 +1,68 @@
+# AI File Manager Configuration
+
+app:
+  name: "AI File Manager"
+  version: "1.0.0"
+
+# Ollama LLM Settings
+llm:
+  host: "http://localhost:11434"
+  model: "mistral"                  # Default model for general tasks
+  classification_model: "mistral"   # Model for file classification
+  temperature: 0.3
+  timeout: 120                      # Seconds
+  max_retries: 3
+  retry_delay: 2                    # Seconds
+
+# Thread Pool Settings
+threading:
+  max_workers: 8                    # ThreadPoolExecutor size
+  scan_batch_size: 500              # Files per DB commit batch
+  max_concurrent_scans: 4           # Max parallel drive scans
+
+# Database Settings
+database:
+  path: "data/file_manager.db"
+  cache_ttl: 86400                  # 24 hours in seconds
+  wal_mode: true
+
+# Scanning Settings
+scanning:
+  excluded_dirs:
+    - "$Recycle.Bin"
+    - "System Volume Information"
+    - "Recovery"
+    - ".git"
+    - "node_modules"
+    - "__pycache__"
+    - ".vs"
+    - ".idea"
+  max_depth: 50                     # Maximum directory recursion depth
+  idle_threshold_days: 180          # Days without access = idle
+
+# Safety Settings
+safety:
+  protected_paths:
+    - "C:\\Windows"
+    - "C:\\Program Files"
+    - "C:\\Program Files (x86)"
+    - "C:\\ProgramData"
+    - "C:\\Users\\Default"
+    - "C:\\Users\\Public"
+  always_confirm_destructive: true
+  use_recycle_bin: true             # send2trash instead of permanent delete
+  max_delete_size_gb: 50            # Warn if deleting more than this
+
+# UI Settings
+ui:
+  theme: "dark"
+  max_chat_history: 100             # Messages to keep in memory
+  message_font_size: 13
+  sidebar_width: 280
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/ai_file_manager.log"
+  rotation: "10 MB"
+  retention: "7 days"
